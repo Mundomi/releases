@@ -39,21 +39,29 @@ Every workspace shares a single local GPU coordinator (`GpuCoordinator`) so mode
 
 ---
 
-## Download (Portable Release Archive + `SHA256SUMS.txt`)
+## Download & Verification (Portable Release Archive + `SHA256SUMS.txt`)
 
-**Public application releases are not yet available.** Approved archives, checksums, and release notes will be published after validation.
+**Public application releases are not yet available.** Approved portable archives (`~25 MB`), signed `release-manifest.txt`, `SHA256SUMS.txt`, and release notes will be published exclusively at [https://github.com/Mundomi/releases](https://github.com/Mundomi/releases) once validation is complete.
 
-After the first approved release is published:
+When an approved Wave 0 release is published:
 
-1. Open **[Releases](https://github.com/Mundomi/releases/releases)** and download the latest portable archive `mundomi-home-ai-studio-0.1.0-wave0.zip` and `SHA256SUMS.txt`.
-2. Verify SHA-256 before unpacking:
+1. Download the release strictly from **[https://github.com/Mundomi/releases](https://github.com/Mundomi/releases)** — every Wave 0 release ships 3 files together:
+   - `mundomi-home-ai-studio-0.1.0-wave0.zip` (sealed portable archive, zero bundled model weights)
+   - `release-manifest.txt` (Ed25519-signed release manifest)
+   - `SHA256SUMS.txt` (checksums covering both the `.zip` archive and `release-manifest.txt`)
+2. Before unpacking or launching, verify the SHA-256 hash against `SHA256SUMS.txt` in PowerShell:
    ```powershell
    Get-FileHash .\mundomi-home-ai-studio-0.1.0-wave0.zip -Algorithm SHA256
+   Get-FileHash .\release-manifest.txt -Algorithm SHA256
    ```
-3. Unpack into an ASCII folder on an SSD, launch `START.cmd`, pick your language, check the upfront hardware + VRAM/disk traffic light, and choose a model preset.
+   *(Or on Git Bash / WSL: `sha256sum -c SHA256SUMS.txt`.)*
+3. Proceed only when the hashes match `SHA256SUMS.txt` exactly. Unpack into a short ASCII folder on an SSD (e.g., `C:\Mundomi`, outside `OneDrive`), launch `START.cmd`, choose your language, review the upfront hardware + VRAM/disk (`+8%`) traffic light, and pick a model preset.
 
-> **Honest Windows SmartScreen & unsigned release notice:**  
-> Planned Wave 0 distribution uses a **sealed portable archive** and will remain **unsigned** until an approved code-signing process is available. Windows Defender SmartScreen may display *"Windows protected your PC / Unknown publisher"*. Always verify the SHA-256 hash above against `SHA256SUMS.txt` on `github.com/Mundomi/releases`, then click **More info → Run anyway** if prompted.
+> **Unsigned Portable Archive Verification (Wave 0):**  
+> Wave 0 builds use a sealed portable archive and remain **unsigned** (no commercial Authenticode signature) until an approved code-signing process is in place, so Windows SmartScreen may display a warning for an unrecognized app. Download strictly from `https://github.com/Mundomi/releases`, verify the archive SHA-256 against `SHA256SUMS.txt` (for example, via PowerShell `Get-FileHash`) before unpacking or running, and proceed only after an exact match. **Do not disable Windows Defender or your antivirus.**
+
+> **Проверка неподписанного портативного архива (Wave 0):**  
+> Сборки Wave 0 распространяются в виде запечатанного портативного архива без коммерческой подписи Authenticode до появления одобренного процесса подписи кода, поэтому Windows SmartScreen может показать предупреждение о неизвестном издателе. Скачивайте релизы строго с `https://github.com/Mundomi/releases`, до распаковки и запуска обязательно сверьте SHA-256 архива с файлом `SHA256SUMS.txt` (например, командой PowerShell `Get-FileHash`) и продолжайте только при точном совпадении хэша. **Не отключайте Windows Defender или антивирус.**
 
 ---
 
