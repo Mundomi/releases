@@ -1,26 +1,27 @@
 MUNDOMI HOME AI STUDIO — END-USER LICENSE AGREEMENT (PROPRIETARY, WAVE 0)
-Effective: 2026-12-04 | Free Evaluation Period Through: 2028-04-12
+Effective: 2026-12-10 | Free Evaluation Period Through: 2028-04-12
 Official Websites: https://mundomi.ru/ · https://mundomi.app/
 Official Releases: https://github.com/Mundomi/releases
 Support & Legal / Takedown Contact: support@mundomi.ru
 
-Copyright (c) 2026 Mundomi Home Ai Studio. All rights reserved.
+Copyright (c) 2026 Maksim Omelchenko (Mundomi Home Ai Studio). All rights reserved.
 
 =============================================================================
 PART I. ENGLISH TERMS (WAVE 0 FREE EVALUATION)
 =============================================================================
 
-1. PROPRIETARY CLOSED-SOURCE SOFTWARE (NOT OPEN SOURCE / NOT MIT)
-1.1. Mundomi Home Ai Studio Portable (the "Software") is proprietary,
-closed-source commercial software. This repository and its GitHub Releases
+1. PROPRIETARY SOFTWARE — PROPRIETARY (NOT OPEN SOURCE / NOT MIT)
+1.1. Mundomi Home Ai Studio Portable (the "Software") is PROPRIETARY
+(NOT OPEN SOURCE) software created solely by Maksim Omelchenko under the
+Mundomi Home Ai Studio brand. This repository and its GitHub Releases
 channel distribute official application builds and documentation only; the
-application source code is NOT open source and is NOT distributed under the
-MIT License.
-1.2. Non-Retroactive Transition: This Agreement governs the current and all
-future builds of the Software (replacing prior MIT or Freeware notices). It
-does not retroactively revoke any rights previously granted under the MIT
-License with respect to earlier open-source code snippets published before
-the transition to closed-source distribution.
+Software is NOT open source and is NOT distributed under the MIT License.
+1.2. Proprietary from Day 1 & Readable Script Files: Wave 0 is the very
+first public binary release of the Software; its source code is private and
+has never been published under any open-source license. Parts of the
+application ship as readable script files for technical reasons; this grants
+no right to modify, redistribute, repack, or circumvent licensing except as
+expressly permitted here or by mandatory law (Civil Code RF Art. 1280).
 1.3. License Grant: Subject to this Agreement, the Rightsholder grants you a
 personal, non-exclusive, non-transferable license to download, unpack, and
 run official Windows builds of the Software locally on your own computers
@@ -29,29 +30,31 @@ for its intended purpose within your active access tier.
 or repacked builds, circumvent technical protection or build-integrity
 checks (including sealed release verification, Civil Code RF Art. 1299),
 reverse-engineer or decompile the Software beyond the mandatory extent
-permitted by applicable law (Civil Code RF Art. 1280), or use a personal
-license to operate a hosted cloud/SaaS/API service for third parties.
+permitted by applicable law (Civil Code RF Art. 1280), or use a license to
+operate a hosted cloud/SaaS/API service for third parties.
 1.5. Unsigned Wave 0 Builds: Early Wave 0 builds are distributed as
 unobfuscated portable archives without a commercial Authenticode signature.
 Always verify archive integrity against official SHA256SUMS.txt published at
 https://github.com/Mundomi/releases before running.
 
 2. FREE EVALUATION PERIOD THROUGH 2028-04-12 & FUTURE ACCESS TIERS
-2.1. Global Free Period: Through 2028-04-12 inclusive, all workspaces and
-features of the Software (including Live Audio Copilot, Director,
-Composition, Agents, and supported models) are provided free of charge
-worldwide. Paid retail checkout is not open in Wave 0 and no payment card
-is required.
+2.1. Global Free Period (Personal & Commercial Work): Through 2028-04-12
+inclusive, all workspaces and features of the Software (including Live Audio
+Copilot, Director, Composition, Agents, and supported models) are provided
+free of charge worldwide for both personal and commercial/work use (subject
+to upstream third-party model licenses under Section 3). Paid checkout is
+not open in Wave 0 and no payment card is required.
 2.2. Post-2028-04-12 Free Base Layer & Paid Pro Modules: After 2028-04-12,
-local Text Chat, light open-licensed models per section, and the Aider agent
-remain free indefinitely. Live Audio Copilot, Director, Composition,
-advanced agents (OpenCode, DSH), and flagship commercial models will require
-a separate prepaid commercial license under the then-published Stage 1 offer.
-Models carrying non-commercial (NC) upstream licenses are never paywalled.
-2.3. Voluntary Donations Separation: Any optional voluntary donations to
-support development (e.g., CloudTips, Boosty) are gratuitous gifts (Civil
-Code RF Ch. 32), are NOT payment for the Software, and grant zero license
-keys, subscriptions, features, or counter-obligations.
+local Text Chat, light open-licensed models per section, LTX 2.5, and the
+Aider agent remain free indefinitely. Live Audio Copilot, Director,
+Composition, advanced agents (OpenCode, DSH), and remaining flagship models
+will require a separate commercial license under the then-published Stage 1
+offer. Models carrying non-commercial (NC) upstream licenses are never
+paywalled.
+2.3. Voluntary Donations Separation: Any optional voluntary donations during
+the free period (e.g., CloudTips, Boosty) are gratuitous gifts (Civil Code
+RF Art. 572), are NOT payment for the Software, and grant zero license keys,
+subscriptions, features, or counter-obligations.
 
 3. BYO-WEIGHTS, THIRD-PARTY OPEN-SOURCE COMPONENTS & GENERATED OUTPUTS
 3.1. No Bundled Model Weights (BYO-Weights): Official release archives
@@ -63,10 +66,10 @@ upstream publishers or SHA-256-verified mirrors under their own licenses,
 archived in Support/Licenses/ (bundled UI fonts Golos Text and Inter are
 licensed under SIL OFL 1.1).
 3.2. User Responsibility for Upstream Model Licenses: The Rightsholder
-grants no rights in third-party models. Before any (especially commercial)
-use of a model, you are solely responsible for complying with its upstream
-license, including non-commercial (NC) restrictions, revenue thresholds,
-mandatory attribution, and export/sanctions clauses.
+grants no rights in third-party models. Before any (especially commercial or
+workplace) use of a model, you are solely responsible for complying with its
+upstream license, including non-commercial (NC) restrictions, revenue
+thresholds, mandatory attribution, and export/sanctions clauses.
 3.3. Outputs: The Rightsholder claims no ownership over texts, images,
 video, or audio you generate locally; rights in generated outputs are
 governed by applicable law and the chosen model's upstream license.
@@ -79,7 +82,7 @@ notice identifying the specific item and requested action to:
 support@mundomi.ru
 Good-faith notices are reviewed and acted upon promptly.
 
-5. LIVE AUDIO COPILOT CONSENT, AGE 18+ & PROHIBITED USES
+5. LIVE AUDIO COPILOT CONSENT & PROHIBITED USES
 5.1. Live Audio Copilot Consent: Live Audio Copilot captures system audio
 (WASAPI) and/or microphone strictly locally and never transmits audio or
 transcripts to the Rightsholder. Before recording or transcribing any call,
@@ -88,17 +91,34 @@ their explicit consent whenever required by applicable law (including Civil
 Code RF Art. 152.2, Criminal Code RF Arts. 137-138, 152-FZ, GDPR, EU AI Act,
 and applicable all-party consent laws). Covert recording, eavesdropping,
 and unlawful automated HR/applicant scoring are strictly prohibited.
-5.2. Prohibited Content & Age 18+: Access to unfiltered models requires
-being 18+ and complying with local law. Creating, editing, or distributing
-CSAM, non-consensual intimate imagery or deepfakes of real people (NCII),
-voice or likeness clones without the person's prior explicit consent, fraud,
-extortion, extremism, or copyright-infringing material is strictly forbidden.
+5.2. Prohibited Content & Age Guidance: The Software is intended for users
+aged 16+ (or younger with parental consent), as generative tools accept
+free-text prompts. Creating, editing, or distributing CSAM, non-consensual
+intimate imagery or deepfakes of real people (NCII), voice or likeness
+clones without the person's prior explicit consent, fraud, extortion,
+extremism, or copyright-infringing material is strictly forbidden.
 
-6. PRIVACY (NETWORK OFF), AS IS DISCLAIMER, LIABILITY & GOVERNING LAW
-6.1. Local Execution & Privacy: The Software contains no ad trackers or
-hidden telemetry; while the in-app Network switch stays OFF, it sends zero
-outbound network traffic. Local execution does not provide legal "anonymity"
-and does not relieve you of compliance with 152-FZ, GDPR, or other laws.
+6. PRIVACY, REGISTRY & NETWORK DISCLOSURE, AS IS DISCLAIMER & GOVERNING LAW
+6.1. Local Execution, Registry, Static Config & Optional Diagnostics: The
+Software contains no ad trackers or hidden telemetry; while the in-app Network
+switch stays OFF, it sends zero outbound network traffic. To manage trials and
+device-bound licenses, the Software performs a read-only read of Windows
+HKLM\SOFTWARE\Microsoft\Cryptography\MachineGuid and SMBIOS identifiers to
+compute a local device hash and stores a small per-user record under
+HKEY_CURRENT_USER; it installs no drivers or services and modifies no
+system-wide settings. When you turn the in-app Network switch ON, the Software
+may fetch a static Ed25519-signed studio-config.json file (no cookies or
+personal identifiers). Separately, ONLY if you explicitly opt in (both auto-send
+and anonymous hardware/stability counters are OFF by default) or manually click
+to send a crash report while Network is ON, the Software transmits strictly
+structured, user-inspectable technical diagnostics (OS, GPU/VRAM/driver,
+backend, module/model ID, sanitized stack frames, and UTC date) containing zero
+prompts, user files, usernames, local paths, MachineGuid, or persistent device
+or user identifiers, with client IP logging disabled at ingestion; you may
+inspect the exact JSON payload before sending and disable or wipe local offline
+crash caching at any time in Settings. Local execution does not provide legal
+"anonymity" and does not relieve you of compliance with 152-FZ, GDPR, or other
+laws.
 6.2. AS IS Disclaimer: To the maximum extent permitted by applicable law,
 the Software is provided "AS IS" and "AS AVAILABLE" without warranty of any
 kind. The Rightsholder is not liable for AI hallucinations or errors (AI
@@ -118,17 +138,19 @@ text in Part II prevails.
 ЧАСТЬ II. УСЛОВИЯ НА РУССКОМ ЯЗЫКЕ (БЕСПЛАТНЫЙ ЭТАП WAVE 0)
 =============================================================================
 
-1. ПРОПРИЕТАРНОЕ ПО С ЗАКРЫТЫМ ИСХОДНЫМ КОДОМ (НЕ OPEN SOURCE / НЕ MIT)
+1. ПРОПРИЕТАРНОЕ ПО (НЕ OPEN SOURCE / НЕ MIT)
 1.1. «Mundomi Home Ai Studio Portable» (далее — «ПО») является
-проприетарным коммерческим ПО с закрытым исходным кодом. Настоящий
-репозиторий и раздел GitHub Releases предназначены исключительно для
-распространения официальных сборок и документации; исходный код ПО НЕ
-является открытым и НЕ распространяется по лицензии MIT.
-1.2. Переход без ретроактивного отзыва: Настоящее Соглашение регулирует
-текущую и все последующие сборки ПО (заменяя прежние упоминания MIT или
-Freeware) и не отзывает ретроактивно права, ранее возникшие по лицензии
-MIT в отношении отдельных открытых фрагментов, опубликованных до перехода к
-закрытому распространению.
+проприетарным ПО (НЕ open source), единолично созданным Максимом
+Омельченко под брендом Mundomi Home Ai Studio. Настоящий репозиторий и
+раздел GitHub Releases предназначены исключительно для распространения
+официальных сборок и документации; ПО НЕ является открытым и НЕ
+распространяется по лицензии MIT.
+1.2. Проприетарное ПО с первого дня и читаемые скрипт-файлы: Волна 0
+(Wave 0) — первый публичный бинарный релиз ПО; исходный код ПО никогда не
+публиковался под открытой лицензией. Часть модулей поставляется в виде
+читаемых скрипт-файлов по техническим причинам; это не даёт права изменять,
+распространять, перепаковывать ПО или обходить проверки лицензирования за
+пределами случаев, прямо разрешённых ГК РФ ст. 1280.
 1.3. Предоставление лицензии: Правообладатель предоставляет Пользователю
 персональную простую (неисключительную) непередаваемую лицензию на
 загрузку, распаковку и локальный запуск официальных сборок ПО для Windows
@@ -137,28 +159,32 @@ MIT в отношении отдельных открытых фрагменто
 распространять изменённые или перепакованные сборки, обходить технические
 средства защиты авторских прав и проверки целостности сборок (--seal,
 ГК РФ ст. 1299), декомпилировать или модифицировать ПО за пределами
-случаев, прямо разрешённых ГК РФ ст. 1280, а также использовать
-персональную лицензию для оказания облачных SaaS/API-услуг третьим лицам.
+случаев, прямо разрешённых ГК РФ ст. 1280, а также использовать лицензию
+для оказания облачных SaaS/API-услуг третьим лицам.
 1.5. Неподписанные сборки Wave 0: Ранние сборки Wave 0 публикуются в виде
 портативного архива без обфускации и без коммерческой подписи Authenticode.
 Перед запуском сверяйте SHA-256 с официальным файлом SHA256SUMS.txt на
 https://github.com/Mundomi/releases.
 
 2. БЕСПЛАТНЫЙ ПЕРИОД ДО 2028-04-12 И ПОСЛЕДУЮЩИЕ УРОВНИ ДОСТУПА
-2.1. Бесплатный период: По 2028-04-12 включительно все разделы и функции ПО
-(включая Live Audio Copilot, Режиссёр, Композицию, Агентов и поддерживаемые
-модели) предоставляются бесплатно по всему миру. Платные продажи в Wave 0
-не открыты; банковская карта не требуется.
+2.1. Бесплатный период (личное и коммерческое использование): По 2028-04-12
+включительно все разделы и функции ПО (включая Live Audio Copilot,
+Режиссёр, Композицию, Агентов и поддерживаемые модели) предоставляются
+бесплатно по всему миру как для личного, так и для коммерческого/рабочего
+использования (при соблюдении лицензий сторонних моделей по разделу 3).
+Платные продажи в Wave 0 не открыты; банковская карта не требуется.
 2.2. Уровни после 2028-04-12: После 2028-04-12 локальный текстовый чат,
-облегчённые модели с открытыми лицензиями в каждом разделе и агент Aider
-остаются бесплатными бессрочно. Live Audio Copilot, Режиссёр, Композиция,
-расширенные агенты (OpenCode, DSH) и флагманские коммерческие модели
-потребуют отдельной предоплатной лицензии на условиях оферты Этапа 1.
-Модели с некоммерческими (NC) лицензиями платным ключом не закрываются.
-2.3. Добровольные пожертвования: Любые добровольные переводы в поддержку
-разработки (CloudTips, Boosty и др.) являются безвозмездным дарением
-(ГК РФ гл. 32), НЕ являются оплатой ПО и не предоставляют лицензионных
-ключей, подписок, функций или встречных обязательств.
+облегчённые модели с открытыми лицензиями в каждом разделе, модель LTX 2.5
+и агент Aider остаются бесплатными бессрочно. Live Audio Copilot, Режиссёр,
+Композиция, расширенные агенты (OpenCode, DSH) и остальные флагманские
+модели потребуют отдельной коммерческой лицензии на условиях оферты
+Этапа 1. Модели с некоммерческими (NC) лицензиями платным ключом не
+закрываются.
+2.3. Добровольные дарения: Любые добровольные переводы в поддержку
+разработки в бесплатный период (CloudTips, Boosty и др.) являются
+безвозмездным дарением (ГК РФ ст. 572), НЕ являются оплатой ПО и не
+предоставляют лицензионных ключей, подписок, функций или встречных
+обязательств.
 
 3. BYO-WEIGHTS, СТОРОННИЕ КОМПОНЕНТЫ И РЕЗУЛЬТАТЫ ГЕНЕРАЦИИ
 3.1. Отсутствие встроенных весов (BYO-Weights): Официальный релизный архив
@@ -182,7 +208,7 @@ SIL OFL 1.1).
 support@mundomi.ru
 Обращения рассматриваются и обрабатываются оперативно.
 
-5. СОГЛАСИЕ УЧАСТНИКОВ В LIVE AUDIO COPILOT, 18+ И ЗАПРЕТЫ
+5. СОГЛАСИЕ УЧАСТНИКОВ В LIVE AUDIO COPILOT И ЗАПРЕТЫ
 5.1. Согласие участников: Live Audio Copilot захватывает системный звук
 (WASAPI) и/или микрофон исключительно локально и не передаёт аудио или
 расшифровки Правообладателю. Перед записью или расшифровкой любого созвона,
@@ -191,18 +217,36 @@ support@mundomi.ru
 (вкл. ГК РФ ст. 152.2, УК РФ ст. 137-138, 152-ФЗ, GDPR, EU AI Act). Скрытая
 запись, прослушивание и незаконная автоматизированная оценка соискателей
 или работников (HR) строго запрещены.
-5.2. Запрещённый контент и 18+: Доступ к моделям категории unfiltered
-разрешён строго лицам 18+. Строго запрещено создание или распространение
-CSAM, несогласованных интимных изображений и дипфейков реальных людей
-(NCII), клонирование голоса или внешности без предварительного явного
-согласия лица, мошенничество, вымогательство, экстремизм и нарушение
-авторских прав.
+5.2. Запрещённый контент и возрастная рекомендация: ПО предназначено для
+пользователей от 16 лет (либо младше — с согласия законных представителей),
+поскольку генеративные инструменты принимают свободный текст. Строго
+запрещено создание или распространение CSAM, несогласованных интимных
+изображений и дипфейков реальных людей (NCII), клонирование голоса или
+внешности без предварительного явного согласия лица, мошенничество,
+вымогательство, экстремизм и нарушение авторских прав.
 
-6. ПРИВАТНОСТЬ (СЕТЬ ВЫКЛ), ОТКАЗ ОТ ГАРАНТИЙ (AS IS) И ПРАВО
-6.1. Приватность: ПО не содержит рекламных трекеров и скрытой телеметрии;
-при выключенном переключателе «Сеть» исходящий трафик отсутствует. Локальная
-работа не является юридической «анонимностью» и не освобождает Пользователя
-от соблюдения 152-ФЗ, GDPR и иных законов.
+6. ПРИВАТНОСТЬ, РЕЕСТР И СЕТЬ, ОТКАЗ ОТ ГАРАНТИЙ (AS IS) И ПРАВО
+6.1. Приватность, реестр, конфигурация и добровольная диагностика: ПО не
+содержит рекламных трекеров и скрытой телеметрии; при выключенном переключателе
+«Сеть» исходящий трафик отсутствует. Для работы пробных запусков и привязки
+лицензий ПО в режиме только чтения считывает системные идентификаторы
+HKLM\SOFTWARE\Microsoft\Cryptography\MachineGuid и SMBIOS для локального
+вычисления хеша устройства и сохраняет небольшую запись состояния в ветке
+реестра текущего пользователя HKEY_CURRENT_USER; драйверы и службы не
+устанавливаются, общесистемные настройки не меняются. При включённом
+пользователем переключателе «Сеть» ПО может загружать статический подписанный
+файл конфигурации studio-config.json (без cookies и персональных
+идентификаторов). Отдельно и ТОЛЬКО при явном согласии пользователя
+(автоотправка и анонимная статистика оборудования/стабильности по умолчанию
+ВЫКЛЮЧЕНЫ) либо при ручной отправке отчёта о сбое при включённой «Сети» ПО
+передаёт строго структурированные технические данные (ОС, модель GPU/VRAM/драйвер,
+бэкенд, модуль/ID модели, очищенный стек вызовов и дату UTC) без промптов,
+файлов пользователя, имён учётных записей, локальных путей, MachineGuid и
+постоянных идентификаторов устройства или пользователя, с отключённым
+логированием IP на приёмнике; точный JSON доступен для просмотра до отправки, а
+локальное кеширование отчётов можно отключить и очистить в любой момент в
+Настройках. Локальная работа не является юридической «анонимностью» и не
+освобождает Пользователя от соблюдения 152-ФЗ, GDPR и иных законов.
 6.2. «КАК ЕСТЬ» (AS IS): В максимальной степени, допускаемой законом, ПО
 предоставляется «КАК ЕСТЬ» без каких-либо гарантий. Правообладатель не несёт
 ответственности за ошибки и галлюцинации ИИ (ответы ИИ не являются
